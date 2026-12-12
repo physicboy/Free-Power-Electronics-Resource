@@ -111,6 +111,7 @@ https://www.powerelectronictips.com/
 - [PressureDrop](http://www.pressure-drop.online/) - Useful for liquid cooling pipe sizing 
 - [Okawa Electric design](http://sim.okawa-denshi.jp/en/) - Several design utilities, including one for filter design
 - [Precharge calculator](https://www.sensata.com/calculator/precharge) - Useful for a quick precharge resistor estimation
+- [Yasser Engineering Calculators](https://yasser-engineering.com/tools/) - Free, no-registration power electronics & battery design calculators (DC-DC stage, inductor design, SiC/IGBT losses, LCL grid filter, HV precharge) with worked engineering guides
 - :tv: Python
 	- [Python for Control Engineering](https://www.youtube.com/watch?v=Hxx0k752LBA&list=WL&index=9)
 	- [Mastering Python Libraries](https://www.youtube.com/playlist?list=PLkdGijFCNuVm4IfZlsZPEt4fPJHfl-0g5) - 5 videos playlist about NumPy, SciPy, Matplotlib, SymPy and Python Image segmentation 
